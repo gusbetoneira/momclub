@@ -179,7 +179,7 @@ img {
   position: relative;
   height: 100vh;
   min-height: 600px;
-  background-image: url('assets/maquinas.jpg'); /* Reverted back strictly to horizontal studio reformers background */
+  background-image: url('maquinas.jpg'); /* Reverted back strictly to horizontal studio reformers background */
   background-size: cover;
   background-position: center;
   display: flex;
